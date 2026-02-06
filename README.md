@@ -1,4 +1,4 @@
-# Google Drive Transcript Processor
+# Video transcript -> youtube thumbnial + 3 social media posts
 
 ## Business Problem
 This workflow automates the processing of transcripts stored in Google Drive, allowing users to generate compelling titles and thumbnails for YouTube videos based on the content of the transcripts. By streamlining this process, users can save time and enhance their video marketing efforts.
